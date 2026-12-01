@@ -1,0 +1,1217 @@
+{
+    "runDate": "2026-12-01",
+    "runTimestamp": "2026-12-01T09:51:16.998023025Z",
+    "dataSourceStatus": {
+        "primary": "massive",
+        "symbolsLoaded": 35,
+        "symbolsFailed": []
+    },
+    "macroRegime": {
+        "regime": "unknown",
+        "label": "Unknown / Mixed",
+        "factors": [
+            "Mixed or inconclusive macro signals"
+        ],
+        "confidence": "low"
+    },
+    "rotation": {
+        "leaders": [
+            {
+                "symbol": "XLC",
+                "label": "Communication Services",
+                "relativeStrength": 12.39,
+                "momentum": 0.52,
+                "score": 69.1,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLY",
+                "label": "Consumer Discretionary",
+                "relativeStrength": 7.27,
+                "momentum": 0.26,
+                "score": 61.2,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLP",
+                "label": "Consumer Staples",
+                "relativeStrength": 5.02,
+                "momentum": -1.23,
+                "score": 56.3,
+                "trend": "strengthening"
+            }
+        ],
+        "laggards": [
+            {
+                "symbol": "SMH",
+                "label": "Semiconductors",
+                "relativeStrength": -11.01,
+                "momentum": -7.71,
+                "score": 25.8,
+                "trend": "weakening"
+            },
+            {
+                "symbol": "XLE",
+                "label": "Energy",
+                "relativeStrength": -8.12,
+                "momentum": -4.22,
+                "score": 33.6,
+                "trend": "weakening"
+            },
+            {
+                "symbol": "XLK",
+                "label": "Technology",
+                "relativeStrength": -6.82,
+                "momentum": -4.95,
+                "score": 34.8,
+                "trend": "weakening"
+            }
+        ],
+        "allScores": [
+            {
+                "symbol": "XLC",
+                "label": "Communication Services",
+                "relativeStrength": 12.39,
+                "momentum": 0.52,
+                "score": 69.1,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLY",
+                "label": "Consumer Discretionary",
+                "relativeStrength": 7.27,
+                "momentum": 0.26,
+                "score": 61.2,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLP",
+                "label": "Consumer Staples",
+                "relativeStrength": 5.02,
+                "momentum": -1.23,
+                "score": 56.3,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLRE",
+                "label": "Real Estate",
+                "relativeStrength": 4.22,
+                "momentum": -1.53,
+                "score": 54.8,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLU",
+                "label": "Utilities",
+                "relativeStrength": 3.32,
+                "momentum": -1.09,
+                "score": 53.9,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLI",
+                "label": "Industrials",
+                "relativeStrength": 2.75,
+                "momentum": -1.08,
+                "score": 53.0,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLF",
+                "label": "Financials",
+                "relativeStrength": 3.65,
+                "momentum": -3.08,
+                "score": 52.4,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLB",
+                "label": "Materials",
+                "relativeStrength": 1.31,
+                "momentum": -0.75,
+                "score": 51.2,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "XLV",
+                "label": "Health Care",
+                "relativeStrength": 2.17,
+                "momentum": -2.94,
+                "score": 50.3,
+                "trend": "strengthening"
+            },
+            {
+                "symbol": "IWM",
+                "label": "Russell 2000 (Small Cap)",
+                "relativeStrength": 0.97,
+                "momentum": -1.42,
+                "score": 50.0,
+                "trend": "neutral"
+            },
+            {
+                "symbol": "SPY",
+                "label": "S&P 500 (Benchmark)",
+                "relativeStrength": 0.0,
+                "momentum": -2.84,
+                "score": 47.2,
+                "trend": "neutral"
+            },
+            {
+                "symbol": "QQQ",
+                "label": "Nasdaq 100 (Growth)",
+                "relativeStrength": -1.67,
+                "momentum": -3.2,
+                "score": 44.3,
+                "trend": "weakening"
+            },
+            {
+                "symbol": "XLK",
+                "label": "Technology",
+                "relativeStrength": -6.82,
+                "momentum": -4.95,
+                "score": 34.8,
+                "trend": "weakening"
+            },
+            {
+                "symbol": "XLE",
+                "label": "Energy",
+                "relativeStrength": -8.12,
+                "momentum": -4.22,
+                "score": 33.6,
+                "trend": "weakening"
+            },
+            {
+                "symbol": "SMH",
+                "label": "Semiconductors",
+                "relativeStrength": -11.01,
+                "momentum": -7.71,
+                "score": 25.8,
+                "trend": "weakening"
+            }
+        ],
+        "topRotationMove": "Communication Services (XLC) leading with RS +12.39% vs SPY",
+        "rankedAt": "2026-12-01T09:54:51.098381316Z"
+    },
+    "topSignals": [
+        {
+            "symbol": "XLC",
+            "score": 70,
+            "conviction": "high",
+            "regime": "unknown",
+            "rotationTrend": "strengthening",
+            "pressurePoints": [
+                {
+                    "symbol": "XLC",
+                    "type": "resistance",
+                    "level": 109.55,
+                    "description": "Near 20-day resistance at 109.55 (0.3% away)",
+                    "strength": "strong"
+                },
+                {
+                    "symbol": "XLC",
+                    "type": "bollinger-squeeze-up",
+                    "level": 0.0,
+                    "description": "Bollinger squeeze with upward bias — volatility coiling, momentum tilting up",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLC",
+                    "type": "volume-dry-up",
+                    "level": 0.0,
+                    "description": "Volume dry-up: price +9.2% over 5d but RVol 0.65x (20d avg) — participation fading",
+                    "strength": "moderate"
+                }
+            ],
+            "rsi": 54.33,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Communication Services strengthening (RS +12.39% vs SPY) | Pressure: Near 20-day resistance at 109.55 (0.3% away); Bollinger squeeze with upward bias — volatility coiling, momentum tilting up; Volume dry-up: price +9.2% over 5d but RVol 0.65x (20d avg) — participation fading | RSI: 54.33"
+        },
+        {
+            "symbol": "XLP",
+            "score": 70,
+            "conviction": "high",
+            "regime": "unknown",
+            "rotationTrend": "strengthening",
+            "pressurePoints": [
+                {
+                    "symbol": "XLP",
+                    "type": "high-volume-node",
+                    "level": 90.38,
+                    "description": "Near high-volume node at 90.38",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLP",
+                    "type": "bollinger-squeeze-down",
+                    "level": 0.0,
+                    "description": "Bollinger squeeze with downward bias — volatility coiling, momentum tilting down",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLP",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "XLP",
+                    "type": "ema-pullback-8",
+                    "level": 91.52404789860161,
+                    "description": "Pulled back 2.4% from recent high to the 8-EMA (91.52) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 51.65,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Consumer Staples strengthening (RS +5.02% vs SPY) | Pressure: Near high-volume node at 90.38; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion; Pulled back 2.4% from recent high to the 8-EMA (91.52) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 51.65"
+        },
+        {
+            "symbol": "XLRE",
+            "score": 58,
+            "conviction": "medium",
+            "regime": "unknown",
+            "rotationTrend": "strengthening",
+            "pressurePoints": [
+                {
+                    "symbol": "XLRE",
+                    "type": "high-volume-node",
+                    "level": 43.09,
+                    "description": "Near high-volume node at 43.09",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLRE",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "XLRE",
+                    "type": "ema-pullback-8",
+                    "level": 43.638473924016544,
+                    "description": "Pulled back 3.6% from recent high to the 8-EMA (43.64) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 39.23,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Real Estate strengthening (RS +4.22% vs SPY) | Pressure: Near high-volume node at 43.09; Price and RSI diverging — potential trend exhaustion; Pulled back 3.6% from recent high to the 8-EMA (43.64) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 39.23"
+        },
+        {
+            "symbol": "XLF",
+            "score": 55,
+            "conviction": "medium",
+            "regime": "unknown",
+            "rotationTrend": "strengthening",
+            "pressurePoints": [
+                {
+                    "symbol": "XLF",
+                    "type": "high-volume-node",
+                    "level": 55.62,
+                    "description": "Near high-volume node at 55.62",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLF",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "XLF",
+                    "type": "ema-pullback-8",
+                    "level": 56.60188877299243,
+                    "description": "Pulled back 5.3% from recent high to the 8-EMA (56.60) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 43.43,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Financials strengthening (RS +3.65% vs SPY) | Pressure: Near high-volume node at 55.62; Price and RSI diverging — potential trend exhaustion; Pulled back 5.3% from recent high to the 8-EMA (56.60) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 43.43"
+        },
+        {
+            "symbol": "XLU",
+            "score": 55,
+            "conviction": "medium",
+            "regime": "unknown",
+            "rotationTrend": "strengthening",
+            "pressurePoints": [
+                {
+                    "symbol": "XLU",
+                    "type": "resistance",
+                    "level": 44.4,
+                    "description": "Near 20-day resistance at 44.40 (1.9% away)",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLU",
+                    "type": "bollinger-squeeze",
+                    "level": 0.0,
+                    "description": "Bollinger Band squeeze — compressed volatility, breakout direction unclear",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLU",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "XLU",
+                    "type": "volume-dry-up",
+                    "level": 0.0,
+                    "description": "Volume dry-up: price +2.0% over 5d but RVol 0.64x (20d avg) — participation fading",
+                    "strength": "moderate"
+                }
+            ],
+            "rsi": 46.59,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Utilities strengthening (RS +3.32% vs SPY) | Pressure: Near 20-day resistance at 44.40 (1.9% away); Bollinger Band squeeze — compressed volatility, breakout direction unclear; Price and RSI diverging — potential trend exhaustion; Volume dry-up: price +2.0% over 5d but RVol 0.64x (20d avg) — participation fading | RSI: 46.59"
+        },
+        {
+            "symbol": "XLV",
+            "score": 53,
+            "conviction": "medium",
+            "regime": "unknown",
+            "rotationTrend": "strengthening",
+            "pressurePoints": [
+                {
+                    "symbol": "XLV",
+                    "type": "high-volume-node",
+                    "level": 183.65,
+                    "description": "Near high-volume node at 183.65",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLV",
+                    "type": "bollinger-squeeze",
+                    "level": 0.0,
+                    "description": "Bollinger Band squeeze — compressed volatility, breakout direction unclear",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLV",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "XLV",
+                    "type": "ema-pullback-8",
+                    "level": 183.07880323869125,
+                    "description": "Pulled back 4.7% from recent high to the 8-EMA (183.08) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 39.65,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Health Care strengthening (RS +2.17% vs SPY) | Pressure: Near high-volume node at 183.65; Bollinger Band squeeze — compressed volatility, breakout direction unclear; Price and RSI diverging — potential trend exhaustion; Pulled back 4.7% from recent high to the 8-EMA (183.08) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 39.65"
+        },
+        {
+            "symbol": "XLY",
+            "score": 50,
+            "conviction": "medium",
+            "regime": "unknown",
+            "rotationTrend": "strengthening",
+            "pressurePoints": [
+                {
+                    "symbol": "XLY",
+                    "type": "high-volume-node",
+                    "level": 117.48,
+                    "description": "Near high-volume node at 117.48",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLY",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "XLY",
+                    "type": "volume-dry-up",
+                    "level": 0.0,
+                    "description": "Volume dry-up: price +7.0% over 5d but RVol 0.62x (20d avg) — participation fading",
+                    "strength": "moderate"
+                }
+            ],
+            "rsi": 48.3,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Consumer Discretionary strengthening (RS +7.27% vs SPY) | Pressure: Near high-volume node at 117.48; Price and RSI diverging — potential trend exhaustion; Volume dry-up: price +7.0% over 5d but RVol 0.62x (20d avg) — participation fading | RSI: 48.3"
+        },
+        {
+            "symbol": "XLB",
+            "score": 50,
+            "conviction": "medium",
+            "regime": "unknown",
+            "rotationTrend": "strengthening",
+            "pressurePoints": [
+                {
+                    "symbol": "XLB",
+                    "type": "high-volume-node",
+                    "level": 51.59,
+                    "description": "Near high-volume node at 51.59",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLB",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "XLB",
+                    "type": "volume-dry-up",
+                    "level": 0.0,
+                    "description": "Volume dry-up: price +7.2% over 5d but RVol 0.75x (20d avg) — participation fading",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "XLB",
+                    "type": "ema-pullback-8",
+                    "level": 51.10196914115315,
+                    "description": "Pulled back 5.1% from recent high to the 8-EMA (51.10) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 43.93,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Materials strengthening (RS +1.31% vs SPY) | Pressure: Near high-volume node at 51.59; Price and RSI diverging — potential trend exhaustion; Volume dry-up: price +7.2% over 5d but RVol 0.75x (20d avg) — participation fading; Pulled back 5.1% from recent high to the 8-EMA (51.10) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 43.93"
+        },
+        {
+            "symbol": "QQQ",
+            "score": 15,
+            "conviction": "noise",
+            "regime": "unknown",
+            "rotationTrend": "weakening",
+            "pressurePoints": [
+                {
+                    "symbol": "QQQ",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "QQQ",
+                    "type": "volume-dry-up",
+                    "level": 0.0,
+                    "description": "Volume dry-up: price +8.2% over 5d but RVol 0.79x (20d avg) — participation fading",
+                    "strength": "moderate"
+                }
+            ],
+            "rsi": 44.45,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Nasdaq 100 (Growth) weakening (RS -1.67% vs SPY) | Pressure: Price and RSI diverging — potential trend exhaustion; Volume dry-up: price +8.2% over 5d but RVol 0.79x (20d avg) — participation fading | RSI: 44.45"
+        },
+        {
+            "symbol": "SPY",
+            "score": 35,
+            "conviction": "low",
+            "regime": "unknown",
+            "rotationTrend": "neutral",
+            "pressurePoints": [
+                {
+                    "symbol": "SPY",
+                    "type": "high-volume-node",
+                    "level": 715.03,
+                    "description": "Near high-volume node at 715.03",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "SPY",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "SPY",
+                    "type": "ema-pullback-8",
+                    "level": 725.7935429521916,
+                    "description": "Pulled back 5.5% from recent high to the 8-EMA (725.79) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 42.78,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: S&P 500 (Benchmark) neutral (RS +0.0% vs SPY) | Pressure: Near high-volume node at 715.03; Price and RSI diverging — potential trend exhaustion; Pulled back 5.5% from recent high to the 8-EMA (725.79) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 42.78"
+        },
+        {
+            "symbol": "IWM",
+            "score": 40,
+            "conviction": "low",
+            "regime": "unknown",
+            "rotationTrend": "neutral",
+            "pressurePoints": [
+                {
+                    "symbol": "IWM",
+                    "type": "high-volume-node",
+                    "level": 266.32,
+                    "description": "Near high-volume node at 266.32",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "IWM",
+                    "type": "volume-dry-up",
+                    "level": 0.0,
+                    "description": "Volume dry-up: price +6.6% over 5d but RVol 0.78x (20d avg) — participation fading",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "IWM",
+                    "type": "ema-pullback-8",
+                    "level": 270.3066945123799,
+                    "description": "Pulled back 4.4% from recent high to the 8-EMA (270.31) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 41.17,
+            "reasoning": "Regime: Unknown / Mixed | Rotation: Russell 2000 (Small Cap) neutral (RS +0.97% vs SPY) | Pressure: Near high-volume node at 266.32; Volume dry-up: price +6.6% over 5d but RVol 0.78x (20d avg) — participation fading; Pulled back 4.4% from recent high to the 8-EMA (270.31) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 41.17"
+        }
+    ],
+    "stockSignals": [
+        {
+            "symbol": "KO",
+            "label": "Coca-Cola",
+            "parentSector": "XLP",
+            "parentSectorLabel": "Consumer Staples",
+            "parentRotationScore": 56.3,
+            "pressurePoints": [
+                {
+                    "symbol": "KO",
+                    "type": "high-volume-node",
+                    "level": 95.8,
+                    "description": "Near high-volume node at 95.80",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "KO",
+                    "type": "bollinger-squeeze-down",
+                    "level": 0.0,
+                    "description": "Bollinger squeeze with downward bias — volatility coiling, momentum tilting down",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "KO",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "KO",
+                    "type": "ema-pullback-8",
+                    "level": 96.98828126442073,
+                    "description": "Pulled back 4.6% from recent high to the 8-EMA (96.99) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 49.64,
+            "score": 91,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Staples (RS +5.02% vs SPY, strengthening) | Pressure: Near high-volume node at 95.80; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion; Pulled back 4.6% from recent high to the 8-EMA (96.99) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 49.64"
+        },
+        {
+            "symbol": "WMT",
+            "label": "Walmart",
+            "parentSector": "XLP",
+            "parentSectorLabel": "Consumer Staples",
+            "parentRotationScore": 56.3,
+            "pressurePoints": [
+                {
+                    "symbol": "WMT",
+                    "type": "high-volume-node",
+                    "level": 128.57,
+                    "description": "Near high-volume node at 128.57",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "WMT",
+                    "type": "bollinger-squeeze-down",
+                    "level": 0.0,
+                    "description": "Bollinger squeeze with downward bias — volatility coiling, momentum tilting down",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "WMT",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "WMT",
+                    "type": "ema-pullback-8",
+                    "level": 130.162788708091,
+                    "description": "Pulled back 2.4% from recent high to the 8-EMA (130.16) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 63.43,
+            "score": 91,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Staples (RS +5.02% vs SPY, strengthening) | Pressure: Near high-volume node at 128.57; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion; Pulled back 2.4% from recent high to the 8-EMA (130.16) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 63.43"
+        },
+        {
+            "symbol": "AMT",
+            "label": "American Tower",
+            "parentSector": "XLRE",
+            "parentSectorLabel": "Real Estate",
+            "parentRotationScore": 54.8,
+            "pressurePoints": [
+                {
+                    "symbol": "AMT",
+                    "type": "high-volume-node",
+                    "level": 185.26,
+                    "description": "Near high-volume node at 185.26",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "AMT",
+                    "type": "bollinger-squeeze",
+                    "level": 0.0,
+                    "description": "Bollinger Band squeeze — compressed volatility, breakout direction unclear",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "AMT",
+                    "type": "ema-pullback-8",
+                    "level": 184.39264128166664,
+                    "description": "Pulled back 6.3% from recent high to the 8-EMA (184.39) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 42.97,
+            "score": 85,
+            "conviction": "high",
+            "reasoning": "Parent: Real Estate (RS +4.22% vs SPY, strengthening) | Pressure: Near high-volume node at 185.26; Bollinger Band squeeze — compressed volatility, breakout direction unclear; Pulled back 6.3% from recent high to the 8-EMA (184.39) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 42.97"
+        },
+        {
+            "symbol": "PSA",
+            "label": "Public Storage",
+            "parentSector": "XLRE",
+            "parentSectorLabel": "Real Estate",
+            "parentRotationScore": 54.8,
+            "pressurePoints": [
+                {
+                    "symbol": "PSA",
+                    "type": "high-volume-node",
+                    "level": 340.47,
+                    "description": "Near high-volume node at 340.47",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "PSA",
+                    "type": "bollinger-squeeze-down",
+                    "level": 0.0,
+                    "description": "Bollinger squeeze with downward bias — volatility coiling, momentum tilting down",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "PSA",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "PSA",
+                    "type": "ema-pullback-8",
+                    "level": 333.3792238854458,
+                    "description": "Pulled back 3.7% from recent high to the 8-EMA (333.38) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 42.74,
+            "score": 85,
+            "conviction": "high",
+            "reasoning": "Parent: Real Estate (RS +4.22% vs SPY, strengthening) | Pressure: Near high-volume node at 340.47; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion; Pulled back 3.7% from recent high to the 8-EMA (333.38) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 42.74"
+        },
+        {
+            "symbol": "AMZN",
+            "label": "Amazon",
+            "parentSector": "XLY",
+            "parentSectorLabel": "Consumer Discretionary",
+            "parentRotationScore": 61.2,
+            "pressurePoints": [
+                {
+                    "symbol": "AMZN",
+                    "type": "high-volume-node",
+                    "level": 255.53,
+                    "description": "Near high-volume node at 255.53",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "AMZN",
+                    "type": "ema-pullback-8",
+                    "level": 254.97154610946754,
+                    "description": "Pulled back 6.0% from recent high to the 8-EMA (254.97) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 45.15,
+            "score": 83,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Discretionary (RS +7.27% vs SPY, strengthening) | Pressure: Near high-volume node at 255.53; Pulled back 6.0% from recent high to the 8-EMA (254.97) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 45.15"
+        },
+        {
+            "symbol": "HD",
+            "label": "Home Depot",
+            "parentSector": "XLY",
+            "parentSectorLabel": "Consumer Discretionary",
+            "parentRotationScore": 61.2,
+            "pressurePoints": [
+                {
+                    "symbol": "HD",
+                    "type": "bollinger-squeeze-down",
+                    "level": 0.0,
+                    "description": "Bollinger squeeze with downward bias — volatility coiling, momentum tilting down",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "HD",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "HD",
+                    "type": "ema-pullback-8",
+                    "level": 352.3832634698639,
+                    "description": "Pulled back 2.3% from recent high to the 8-EMA (352.38) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 51.85,
+            "score": 83,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Discretionary (RS +7.27% vs SPY, strengthening) | Pressure: Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion; Pulled back 2.3% from recent high to the 8-EMA (352.38) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 51.85"
+        },
+        {
+            "symbol": "PEP",
+            "label": "PepsiCo",
+            "parentSector": "XLP",
+            "parentSectorLabel": "Consumer Staples",
+            "parentRotationScore": 56.3,
+            "pressurePoints": [
+                {
+                    "symbol": "PEP",
+                    "type": "bollinger-squeeze-down",
+                    "level": 0.0,
+                    "description": "Bollinger squeeze with downward bias — volatility coiling, momentum tilting down",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "PEP",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "PEP",
+                    "type": "ema-pullback-8",
+                    "level": 142.57154607564323,
+                    "description": "Pulled back 4.1% from recent high to the 8-EMA (142.57) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 50.65,
+            "score": 83,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Staples (RS +5.02% vs SPY, strengthening) | Pressure: Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion; Pulled back 4.1% from recent high to the 8-EMA (142.57) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 50.65"
+        },
+        {
+            "symbol": "HELE",
+            "label": "Helen of Troy (Household & Personal Products)",
+            "parentSector": "XLP",
+            "parentSectorLabel": "Consumer Staples",
+            "parentRotationScore": 56.3,
+            "pressurePoints": [
+                {
+                    "symbol": "HELE",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "HELE",
+                    "type": "volume-dry-up",
+                    "level": 0.0,
+                    "description": "Volume dry-up: price +7.3% over 5d but RVol 0.63x (20d avg) — participation fading",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "HELE",
+                    "type": "ema-pullback-8",
+                    "level": 36.47218211015861,
+                    "description": "Pulled back 5.3% from recent high to the 8-EMA (36.47) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 47.96,
+            "score": 83,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Staples (RS +5.02% vs SPY, strengthening) | Pressure: Price and RSI diverging — potential trend exhaustion; Volume dry-up: price +7.3% over 5d but RVol 0.63x (20d avg) — participation fading; Pulled back 5.3% from recent high to the 8-EMA (36.47) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 47.96"
+        },
+        {
+            "symbol": "PLD",
+            "label": "Prologis",
+            "parentSector": "XLRE",
+            "parentSectorLabel": "Real Estate",
+            "parentRotationScore": 54.8,
+            "pressurePoints": [
+                {
+                    "symbol": "PLD",
+                    "type": "high-volume-node",
+                    "level": 128.03,
+                    "description": "Near high-volume node at 128.03",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "PLD",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "PLD",
+                    "type": "ema-pullback-8",
+                    "level": 126.41042433171768,
+                    "description": "Pulled back 4.5% from recent high to the 8-EMA (126.41) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 35.93,
+            "score": 77,
+            "conviction": "high",
+            "reasoning": "Parent: Real Estate (RS +4.22% vs SPY, strengthening) | Pressure: Near high-volume node at 128.03; Price and RSI diverging — potential trend exhaustion; Pulled back 4.5% from recent high to the 8-EMA (126.41) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 35.93"
+        },
+        {
+            "symbol": "PG",
+            "label": "Procter & Gamble",
+            "parentSector": "XLP",
+            "parentSectorLabel": "Consumer Staples",
+            "parentRotationScore": 56.3,
+            "pressurePoints": [
+                {
+                    "symbol": "PG",
+                    "type": "resistance",
+                    "level": 174.56,
+                    "description": "Near 20-day resistance at 174.56 (0.9% away)",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "PG",
+                    "type": "bollinger-squeeze",
+                    "level": 0.0,
+                    "description": "Bollinger Band squeeze — compressed volatility, breakout direction unclear",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "PG",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                }
+            ],
+            "rsi": 63.11,
+            "score": 76,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Staples (RS +5.02% vs SPY, strengthening) | Pressure: Near 20-day resistance at 174.56 (0.9% away); Bollinger Band squeeze — compressed volatility, breakout direction unclear; Price and RSI diverging — potential trend exhaustion | RSI: 63.11"
+        },
+        {
+            "symbol": "O",
+            "label": "Realty Income",
+            "parentSector": "XLRE",
+            "parentSectorLabel": "Real Estate",
+            "parentRotationScore": 54.8,
+            "pressurePoints": [
+                {
+                    "symbol": "O",
+                    "type": "resistance",
+                    "level": 60.68,
+                    "description": "Near 20-day resistance at 60.68 (1.8% away)",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "O",
+                    "type": "bollinger-squeeze-down",
+                    "level": 0.0,
+                    "description": "Bollinger squeeze with downward bias — volatility coiling, momentum tilting down",
+                    "strength": "moderate"
+                },
+                {
+                    "symbol": "O",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                }
+            ],
+            "rsi": 50.97,
+            "score": 76,
+            "conviction": "high",
+            "reasoning": "Parent: Real Estate (RS +4.22% vs SPY, strengthening) | Pressure: Near 20-day resistance at 60.68 (1.8% away); Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion | RSI: 50.97"
+        },
+        {
+            "symbol": "TGT",
+            "label": "Target",
+            "parentSector": "XLY",
+            "parentSectorLabel": "Consumer Discretionary",
+            "parentRotationScore": 61.2,
+            "pressurePoints": [
+                {
+                    "symbol": "TGT",
+                    "type": "ema-pullback-8",
+                    "level": 169.50177213533254,
+                    "description": "Pulled back 3.2% from recent high to the 8-EMA (169.50) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 57.45,
+            "score": 75,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Discretionary (RS +7.27% vs SPY, strengthening) | Pressure: Pulled back 3.2% from recent high to the 8-EMA (169.50) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 57.45"
+        },
+        {
+            "symbol": "COST",
+            "label": "Costco",
+            "parentSector": "XLP",
+            "parentSectorLabel": "Consumer Staples",
+            "parentRotationScore": 56.3,
+            "pressurePoints": [
+                {
+                    "symbol": "COST",
+                    "type": "momentum-divergence",
+                    "level": 0.0,
+                    "description": "Price and RSI diverging — potential trend exhaustion",
+                    "strength": "weak"
+                },
+                {
+                    "symbol": "COST",
+                    "type": "ema-pullback-8",
+                    "level": 1090.4647930477768,
+                    "description": "Pulled back 3.9% from recent high to the 8-EMA (1090.46) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 55.63,
+            "score": 75,
+            "conviction": "high",
+            "reasoning": "Parent: Consumer Staples (RS +5.02% vs SPY, strengthening) | Pressure: Price and RSI diverging — potential trend exhaustion; Pulled back 3.9% from recent high to the 8-EMA (1090.46) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 55.63"
+        },
+        {
+            "symbol": "NKE",
+            "label": "Nike",
+            "parentSector": "XLY",
+            "parentSectorLabel": "Consumer Discretionary",
+            "parentRotationScore": 61.2,
+            "pressurePoints": [
+                {
+                    "symbol": "NKE",
+                    "type": "ema-pullback-8",
+                    "level": 36.15034208910113,
+                    "description": "Pulled back 11.8% from recent high to the 8-EMA (36.15) in an intact uptrend — better risk/reward than chasing the breakout",
+                    "strength": "strong"
+                }
+            ],
+            "rsi": 37.4,
+            "score": 69,
+            "conviction": "medium",
+            "reasoning": "Parent: Consumer Discretionary (RS +7.27% vs SPY, strengthening) | Pressure: Pulled back 11.8% from recent high to the 8-EMA (36.15) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 37.4"
+        },
+        {
+            "symbol": "TSLA",
+            "label": "Tesla",
+            "parentSector": "XLY",
+            "parentSectorLabel": "Consumer Discretionary",
+            "parentRotationScore": 61.2,
+            "pressurePoints": [
+                {
+                    "symbol": "TSLA",
+                    "type": "resistance",
+                    "level": 417.0,
+                    "description": "Near 20-day resistance at 417.00 (0.8% away)",
+                    "strength": "moderate"
+                }
+            ],
+            "rsi": 61.32,
+            "score": 68,
+            "conviction": "medium",
+            "reasoning": "Parent: Consumer Discretionary (RS +7.27% vs SPY, strengthening) | Pressure: Near 20-day resistance at 417.00 (0.8% away) | RSI: 61.32"
+        },
+        {
+            "symbol": "F",
+            "label": "Ford Motor",
+            "parentSector": "XLY",
+            "parentSectorLabel": "Consumer Discretionary",
+            "parentRotationScore": 61.2,
+            "pressurePoints": [
+                {
+                    "symbol": "F",
+                    "type": "high-volume-node",
+                    "level": 12.21,
+                    "description": "Near high-volume node at 12.21",
+                    "strength": "moderate"
+                }
+            ],
+            "rsi": 45.88,
+            "score": 68,
+            "conviction": "medium",
+            "reasoning": "Parent: Consumer Discretionary (RS +7.27% vs SPY, strengthening) | Pressure: Near high-volume node at 12.21 | RSI: 45.88"
+        },
+        {
+            "symbol": "NGVC",
+            "label": "Natural Grocers by Vitamin Cottage",
+            "parentSector": "XLP",
+            "parentSectorLabel": "Consumer Staples",
+            "parentRotationScore": 56.3,
+            "pressurePoints": [
+                {
+                    "symbol": "NGVC",
+                    "type": "rsi-oversold",
+                    "level": 0.0,
+                    "description": "RSI oversold at 27.63",
+                    "strength": "moderate"
+                }
+            ],
+            "rsi": 27.63,
+            "score": 64,
+            "conviction": "medium",
+            "reasoning": "Parent: Consumer Staples (RS +5.02% vs SPY, strengthening) | Pressure: RSI oversold at 27.63 | RSI: 27.63"
+        },
+        {
+            "symbol": "EQIX",
+            "label": "Equinix",
+            "parentSector": "XLRE",
+            "parentSectorLabel": "Real Estate",
+            "parentRotationScore": 54.8,
+            "pressurePoints": [
+                {
+                    "symbol": "EQIX",
+                    "type": "high-volume-node",
+                    "level": 1001.87,
+                    "description": "Near high-volume node at 1001.87",
+                    "strength": "moderate"
+                }
+            ],
+            "rsi": 31.81,
+            "score": 62,
+            "conviction": "medium",
+            "reasoning": "Parent: Real Estate (RS +4.22% vs SPY, strengthening) | Pressure: Near high-volume node at 1001.87 | RSI: 31.81"
+        },
+        {
+            "symbol": "RIVN",
+            "label": "Rivian Automotive",
+            "parentSector": "XLY",
+            "parentSectorLabel": "Consumer Discretionary",
+            "parentRotationScore": 61.2,
+            "pressurePoints": [],
+            "rsi": 34.17,
+            "score": 54,
+            "conviction": "medium",
+            "reasoning": "Parent: Consumer Discretionary (RS +7.27% vs SPY, strengthening) | No significant pressure points | RSI: 34.17"
+        },
+        {
+            "symbol": "OPEN",
+            "label": "Opendoor (iBuying)",
+            "parentSector": "XLRE",
+            "parentSectorLabel": "Real Estate",
+            "parentRotationScore": 54.8,
+            "pressurePoints": [],
+            "rsi": 39.92,
+            "score": 54,
+            "conviction": "medium",
+            "reasoning": "Parent: Real Estate (RS +4.22% vs SPY, strengthening) | No significant pressure points | RSI: 39.92"
+        }
+    ],
+    "watchlistChanges": [
+        "XLC: ADD to watchlist — score 70/100",
+        "XLP: ADD to watchlist — score 70/100",
+        "XLRE: Monitor — score 58/100",
+        "XLF: Monitor — score 55/100",
+        "XLU: Monitor — score 55/100"
+    ],
+    "warnings": [],
+    "fourOhOneK": {
+        "date": "2026-12-01",
+        "cashAvailable": 2600.0,
+        "cashNote": "Update cashAvailable in reports/401k-state.json when you move funds from core 401k",
+        "totalPositions": 3,
+        "positions": [
+            {
+                "ticker": "FIDRX",
+                "fundName": "Fidelity Select Industrials",
+                "parentEtf": "XLI",
+                "entryDate": "2026-07-14",
+                "entrySignalScore": 53.5,
+                "daysHeld": 140,
+                "canSellWithoutFee": true,
+                "consecutiveLeaderDays": 0,
+                "consecutiveLaggardDays": 0
+            },
+            {
+                "ticker": "FSLEX",
+                "fundName": "Fidelity Environment & Alt Energy",
+                "parentEtf": "XLU",
+                "entryDate": "2026-07-14",
+                "entrySignalScore": 52.3,
+                "daysHeld": 140,
+                "canSellWithoutFee": true,
+                "consecutiveLeaderDays": 0,
+                "consecutiveLaggardDays": 0
+            },
+            {
+                "ticker": "FSELX",
+                "fundName": "Fidelity Select Semiconductors",
+                "parentEtf": "SMH",
+                "entryDate": "2026-07-14",
+                "entrySignalScore": 37.6,
+                "daysHeld": 140,
+                "canSellWithoutFee": true,
+                "consecutiveLeaderDays": 0,
+                "consecutiveLaggardDays": 64
+            }
+        ],
+        "recommendations": [
+            {
+                "action": "hold",
+                "ticker": "FIDRX",
+                "fundName": "Fidelity Select Industrials",
+                "parentEtf": "XLI",
+                "daysHeld": 140,
+                "canSellWithoutFee": true,
+                "reason": "XLI rotation holding. No fee to exit.",
+                "urgency": "low"
+            },
+            {
+                "action": "hold",
+                "ticker": "FSLEX",
+                "fundName": "Fidelity Environment & Alt Energy",
+                "parentEtf": "XLU",
+                "daysHeld": 140,
+                "canSellWithoutFee": true,
+                "reason": "XLU rotation holding. No fee to exit.",
+                "urgency": "low"
+            },
+            {
+                "action": "exit-now",
+                "ticker": "FSELX",
+                "fundName": "Fidelity Select Semiconductors",
+                "parentEtf": "SMH",
+                "daysHeld": 140,
+                "canSellWithoutFee": true,
+                "reason": "SMH has been a laggard for 64 consecutive days. Exit confirmed — no redemption fee.",
+                "urgency": "high"
+            }
+        ],
+        "entryOpportunities": [],
+        "summary": [
+            "🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free",
+            "✅ HOLD: FIDRX, FSLEX"
+        ]
+    }
+}
