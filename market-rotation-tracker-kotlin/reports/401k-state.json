@@ -11,7 +11,7 @@
             "entrySignalScore": 53.5,
             "daysHeld": 150,
             "canSellWithoutFee": true,
-            "consecutiveLeaderDays": 0,
+            "consecutiveLeaderDays": 1,
             "consecutiveLaggardDays": 0
         },
         {
@@ -22,7 +22,7 @@
             "entrySignalScore": 52.3,
             "daysHeld": 150,
             "canSellWithoutFee": true,
-            "consecutiveLeaderDays": 2,
+            "consecutiveLeaderDays": 0,
             "consecutiveLaggardDays": 0
         },
         {
@@ -34,10 +34,11 @@
             "daysHeld": 150,
             "canSellWithoutFee": true,
             "consecutiveLeaderDays": 0,
-            "consecutiveLaggardDays": 79
+            "consecutiveLaggardDays": 80
         }
     ],
     "recentActions": [
+        "2026-12-11: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX | 💰 CASH AVAILABLE: 2600 — 1 entry opportunity/ies identified | 📋 POTENTIAL ENTRIES: FRESX (XLRE)",
         "2026-12-11: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX | 💰 CASH AVAILABLE: 2600 — 1 entry opportunity/ies identified | 📋 POTENTIAL ENTRIES: FSENX (XLE)",
         "2026-12-10: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX | 💰 CASH AVAILABLE: 2600 — 1 entry opportunity/ies identified | 📋 POTENTIAL ENTRIES: FSENX (XLE)",
         "2026-12-10: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX | 💰 CASH AVAILABLE: 2600 — 1 entry opportunity/ies identified | 📋 POTENTIAL ENTRIES: FSENX (XLE)",
@@ -46,7 +47,6 @@
         "2026-12-08: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX",
         "2026-12-08: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX",
         "2026-12-07: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX | 💰 CASH AVAILABLE: 2600 — 1 entry opportunity/ies identified | 📋 POTENTIAL ENTRIES: FSDPX (XLB)",
-        "2026-12-04: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX | 💰 CASH AVAILABLE: 2600 — 1 entry opportunity/ies identified | 📋 POTENTIAL ENTRIES: FSDPX (XLB)",
-        "2026-12-04: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX"
+        "2026-12-04: 🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free | ✅ HOLD: FIDRX, FSLEX | 💰 CASH AVAILABLE: 2600 — 1 entry opportunity/ies identified | 📋 POTENTIAL ENTRIES: FSDPX (XLB)"
     ]
 }
