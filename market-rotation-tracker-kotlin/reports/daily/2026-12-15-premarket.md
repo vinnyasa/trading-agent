@@ -1,6 +1,6 @@
 # Market Rotation Daily Report — 2026-12-15
 
-Run: 2026-12-15T08:34:14.074787710Z
+Run: 2026-12-15T15:21:10.897348178Z
 Data source: massive | Symbols loaded: 28
 
 ## Today's Action Summary
@@ -359,13 +359,13 @@ Parent: Real Estate (RS +5.68% vs SPY, strengthening) | Pressure: Near high-volu
 |---|---|---|---|---|---|
 | FIDRX — Fidelity Select Industrials | XLI | 154 | ✅ Yes | 0 | 0 |
 | FSLEX — Fidelity Environment & Alt Energy | XLU | 154 | ✅ Yes | 0 | 0 |
-| FSELX — Fidelity Select Semiconductors | SMH | 154 | ✅ Yes | 0 | 82 |
+| FSELX — Fidelity Select Semiconductors | SMH | 154 | ✅ Yes | 0 | 83 |
 
 ### Recommendations
 
 ✅ **FIDRX** (HOLD): XLI rotation holding. No fee to exit.
 ✅ **FSLEX** (HOLD): XLU rotation holding. No fee to exit.
-🔴 **FSELX** (EXIT-NOW): SMH has been a laggard for 82 consecutive days. Exit confirmed — no redemption fee.
+🔴 **FSELX** (EXIT-NOW): SMH has been a laggard for 83 consecutive days. Exit confirmed — no redemption fee.
 
 ### Entry Opportunities
 
