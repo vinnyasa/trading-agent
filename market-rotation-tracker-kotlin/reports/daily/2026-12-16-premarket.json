@@ -1,6 +1,6 @@
 {
     "runDate": "2026-12-16",
-    "runTimestamp": "2026-12-16T05:00:34.767000292Z",
+    "runTimestamp": "2026-12-16T09:29:13.740792612Z",
     "dataSourceStatus": {
         "primary": "massive",
         "symbolsLoaded": 28,
@@ -190,7 +190,7 @@
             }
         ],
         "topRotationMove": "Communication Services (XLC) leading with RS +8.06% vs SPY",
-        "rankedAt": "2026-12-16T05:04:19.336335589Z"
+        "rankedAt": "2026-12-16T09:32:47.144700238Z"
     },
     "topSignals": [
         {
@@ -910,7 +910,7 @@
                 "daysHeld": 155,
                 "canSellWithoutFee": true,
                 "consecutiveLeaderDays": 0,
-                "consecutiveLaggardDays": 84
+                "consecutiveLaggardDays": 85
             }
         ],
         "recommendations": [
@@ -941,7 +941,7 @@
                 "parentEtf": "SMH",
                 "daysHeld": 155,
                 "canSellWithoutFee": true,
-                "reason": "SMH has been a laggard for 84 consecutive days. Exit confirmed — no redemption fee.",
+                "reason": "SMH has been a laggard for 85 consecutive days. Exit confirmed — no redemption fee.",
                 "urgency": "high"
             }
         ],
