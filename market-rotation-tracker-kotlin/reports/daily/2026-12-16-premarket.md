@@ -1,7 +1,7 @@
 # Market Rotation Daily Report — 2026-12-16
 
-Run: 2026-12-16T09:29:13.740792612Z
-Data source: massive | Symbols loaded: 28
+Run: 2026-12-17T01:45:35.915647711Z
+Data source: massive | Symbols loaded: 26
 
 ## Today's Action Summary
 
@@ -9,23 +9,20 @@ Data source: massive | Symbols loaded: 28
 
 **Position sizing guide:** High conviction 15–20% of account · Medium 8–12% · Low 3–5% · Noise/none, sit out. (401k fund positions are additionally capped at 35% each.)
 
-**Rotation leaders:** XLC (Communication Services, RS +8.06%), XLRE (Real Estate, RS +5.27%), XLP (Consumer Staples, RS +1.87%)
-**Avoid / underweight:** SMH (RS -4.38%), XLE (RS -3.62%), XLF (RS -2.29%)
+**Rotation leaders:** XLC (Communication Services, RS +8.32%), XLRE (Real Estate, RS +5.34%), QQQ (Nasdaq 100 (Growth), RS +2.21%)
+**Avoid / underweight:** XLE (RS -4.78%), XLF (RS -1.88%), XLB (RS -0.75%)
 
-**XLRE — HIGH conviction (70/100):** Clean rotation signal, RSI 50 — trend entry. No major overhead resistance. Also worth noting: pulled back to the 8-EMA (43.69) after breaking out — a better risk/reward add point than chasing here. _Suggested size: 15–20% of account._
-**XLC — MEDIUM conviction (60/100):** Monitor. RS strengthening, RSI 59. _Suggested size: 8–12% of account._
-**XLP — MEDIUM conviction (58/100):** Monitor. RS strengthening, RSI 29. _Suggested size: 8–12% of account._
+**XLC — MEDIUM conviction (60/100):** Monitor. RS strengthening, RSI 58. _Suggested size: 8–12% of account._
+**XLRE — MEDIUM conviction (60/100):** Monitor. RS strengthening, RSI 48. _Suggested size: 8–12% of account._
+**QQQ — MEDIUM conviction (60/100):** Monitor. RS strengthening, RSI 51. _Suggested size: 8–12% of account._
 
 **Top stock setups:**
-- **EQIX** (Equinix, XLRE): Squeeze-up in strong sector — watch for breakout (also pulled back to 21-EMA after breakout — better risk/reward entry) — Score 91/100 _(size: 15–20% of account)_
-- **PSA** (Public Storage, XLRE): Squeeze-down — hold off on a long. Bearish alt: puts on PSA or an inverse ETF — Score 85/100 _(no long entry yet — if it triggers, size at 15–20% of account)_
-- **KO** (Coca-Cola, XLP): RSI oversold in a leading sector — potential bounce entry — Score 85/100 _(size: 15–20% of account)_
-- **COST** (Costco, XLP): RSI oversold in a leading sector — potential bounce entry — Score 85/100 _(size: 15–20% of account)_
-- **WMT** (Walmart, XLP): RSI oversold in a leading sector — potential bounce entry — Score 84/100 _(size: 15–20% of account)_
-- **O** (Realty Income, XLRE): Squeeze-down — hold off on a long. Bearish alt: puts on O or an inverse ETF (also pulled back to 8-EMA after breakout — better risk/reward entry) — Score 77/100 _(no long entry yet — if it triggers, size at 15–20% of account)_
-- **PEP** (PepsiCo, XLP): Squeeze-up in strong sector — watch for breakout (also pulled back to 8-EMA after breakout — better risk/reward entry) — Score 75/100 _(size: 15–20% of account)_
-- **NGVC** (Natural Grocers by Vitamin Cottage, XLP): RSI 42, sector rotation supporting (also pulled back to 8-EMA after breakout — better risk/reward entry) — Score 75/100 _(size: 15–20% of account)_
-- **PG** (Procter & Gamble, XLP): Squeeze-down — hold off on a long. Bearish alt: puts on PG or an inverse ETF (also pulled back to 8-EMA after breakout — better risk/reward entry) — Score 73/100 _(no long entry yet — if it triggers, size at 15–20% of account)_
+- **O** (Realty Income, XLRE): Squeeze-down — hold off on a long. Bearish alt: puts on O or an inverse ETF (also pulled back to 8-EMA after breakout — better risk/reward entry) — Score 93/100 _(no long entry yet — if it triggers, size at 15–20% of account)_
+- **AMZN** (Amazon, QQQ): Squeeze-down — hold off on a long. Bearish alt: puts on AMZN or an inverse ETF (also pulled back to 8-EMA after breakout — better risk/reward entry) — Score 81/100 _(no long entry yet — if it triggers, size at 15–20% of account)_
+- **PLD** (Prologis, XLRE): RSI 44, sector rotation supporting (also pulled back to 8-EMA after breakout — better risk/reward entry) — Score 77/100 _(size: 15–20% of account)_
+- **PSA** (Public Storage, XLRE): RSI 33, sector rotation supporting (also pulled back to 8-EMA after breakout — better risk/reward entry) — Score 77/100 _(size: 15–20% of account)_
+- **EQIX** (Equinix, XLRE): Squeeze-up in strong sector — watch for breakout — Score 76/100 _(size: 15–20% of account)_
+- **OPEN** (Opendoor (iBuying), XLRE): RSI oversold in a leading sector — potential bounce entry — Score 72/100 _(size: 15–20% of account)_
 
 ## Macro Regime
 
@@ -35,119 +32,110 @@ Data source: massive | Symbols loaded: 28
 
 ## Sector Rotation
 
-**Communication Services (XLC) leading with RS +8.06% vs SPY**
+**Communication Services (XLC) leading with RS +8.32% vs SPY**
 
 | Rank | Symbol | Sector | RS vs SPY | Momentum | Score | Trend |
 |---|---|---|---|---|---|---|
-| ▲ Leader | XLC | Communication Services | +8.06% | -2.6% | 59.5 | strengthening |
-| ▲ Leader | XLRE | Real Estate | +5.27% | -0.11% | 57.8 | strengthening |
-| ▲ Leader | XLP | Consumer Staples | +1.87% | -2.89% | 49.9 | strengthening |
-| ▼ Laggard | SMH | Semiconductors | -4.38% | -12.32% | 31.1 | weakening |
-| ▼ Laggard | XLE | Energy | -3.62% | -9.72% | 34.8 | weakening |
-| ▼ Laggard | XLF | Financials | -2.29% | -7.09% | 39.5 | weakening |
+| ▲ Leader | XLC | Communication Services | +8.32% | -1.6% | 60.9 | strengthening |
+| ▲ Leader | XLRE | Real Estate | +5.34% | -0.07% | 57.9 | strengthening |
+| ▲ Leader | QQQ | Nasdaq 100 (Growth) | +2.21% | -4.1% | 49.2 | strengthening |
+| ▼ Laggard | XLE | Energy | -4.78% | -10.14% | 32.7 | weakening |
+| ▼ Laggard | XLF | Financials | -1.88% | -7.06% | 40.1 | weakening |
+| ▼ Laggard | XLB | Materials | -0.75% | -7.02% | 41.9 | neutral |
 
 ## Top Confluence Signals
 
-### 🟢 XLRE — Score: 70/100 (HIGH)
+### 🟡 XLC — Score: 60/100 (MEDIUM)
 
-Regime: Unknown / Mixed | Rotation: Real Estate strengthening (RS +5.27% vs SPY) | Pressure: Near high-volume node at 43.09; Bollinger Band squeeze — compressed volatility, breakout direction unclear; Pulled back 2.8% from recent high to the 8-EMA (43.69) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 50.7
+Regime: Unknown / Mixed | Rotation: Communication Services strengthening (RS +8.32% vs SPY) | Pressure: Pulled back 3.0% from recent high to the 8-EMA (109.21) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 58.74
 
-**Suggested position size:** 15–20% of account
+**Suggested position size:** 8–12% of account
+
+**Pressure points:**
+- [strong] Pulled back 3.0% from recent high to the 8-EMA (109.21) in an intact uptrend — better risk/reward than chasing the breakout
+
+### 🟡 XLRE — Score: 60/100 (MEDIUM)
+
+Regime: Unknown / Mixed | Rotation: Real Estate strengthening (RS +5.34% vs SPY) | Pressure: Near high-volume node at 43.09; Bollinger squeeze with upward bias — volatility coiling, momentum tilting up; Pulled back 2.3% from recent high to the 8-EMA (43.71) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 48.54
+
+**Suggested position size:** 8–12% of account
 
 **Pressure points:**
 - [moderate] Near high-volume node at 43.09
-- [moderate] Bollinger Band squeeze — compressed volatility, breakout direction unclear
-- [strong] Pulled back 2.8% from recent high to the 8-EMA (43.69) in an intact uptrend — better risk/reward than chasing the breakout
+- [moderate] Bollinger squeeze with upward bias — volatility coiling, momentum tilting up
+- [strong] Pulled back 2.3% from recent high to the 8-EMA (43.71) in an intact uptrend — better risk/reward than chasing the breakout
 
-### 🟡 XLC — Score: 60/100 (MEDIUM)
+### 🟡 QQQ — Score: 60/100 (MEDIUM)
 
-Regime: Unknown / Mixed | Rotation: Communication Services strengthening (RS +8.06% vs SPY) | Pressure: Pulled back 3.7% from recent high to the 8-EMA (109.32) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 59.04
-
-**Suggested position size:** 8–12% of account
-
-**Pressure points:**
-- [strong] Pulled back 3.7% from recent high to the 8-EMA (109.32) in an intact uptrend — better risk/reward than chasing the breakout
-
-### 🟡 XLP — Score: 58/100 (MEDIUM)
-
-Regime: Unknown / Mixed | Rotation: Consumer Staples strengthening (RS +1.87% vs SPY) | Pressure: RSI oversold at 29.65; Near 20-day support at 87.86 (0.0% away); Near high-volume node at 90.38; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down | RSI: 29.65
+Regime: Unknown / Mixed | Rotation: Nasdaq 100 (Growth) strengthening (RS +2.21% vs SPY) | Pressure: Near high-volume node at 635.51; Bollinger squeeze with upward bias — volatility coiling, momentum tilting up; Price and RSI diverging — potential trend exhaustion; Pulled back 5.6% from recent high to the 8-EMA (639.82) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 51.81
 
 **Suggested position size:** 8–12% of account
-
-**Pressure points:**
-- [moderate] RSI oversold at 29.65
-- [strong] Near 20-day support at 87.86 (0.0% away)
-- [moderate] Near high-volume node at 90.38
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
-
-### 🔴 XLV — Score: 48/100 (LOW)
-
-Regime: Unknown / Mixed | Rotation: Health Care neutral (RS +0.56% vs SPY) | Pressure: RSI oversold at 29.64; Near 20-day support at 175.75 (0.1% away); Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; 7 consecutive red candles — streak exhaustion risk | RSI: 29.64
-
-**Suggested position size:** 3–5% of account
-
-**Pressure points:**
-- [moderate] RSI oversold at 29.64
-- [strong] Near 20-day support at 175.75 (0.1% away)
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
-- [moderate] 7 consecutive red candles — streak exhaustion risk
-
-### 🔴 XLY — Score: 48/100 (LOW)
-
-Regime: Unknown / Mixed | Rotation: Consumer Discretionary strengthening (RS +3.14% vs SPY) | Pressure: Near 20-day support at 112.03 (1.4% away) | RSI: 35.54
-
-**Suggested position size:** 3–5% of account
-
-**Pressure points:**
-- [moderate] Near 20-day support at 112.03 (1.4% away)
-
-### 🔴 XLU — Score: 48/100 (LOW)
-
-Regime: Unknown / Mixed | Rotation: Utilities strengthening (RS +1.89% vs SPY) | Pressure: Near 20-day support at 41.78 (0.3% away); Near high-volume node at 42.69 | RSI: 34.99
-
-**Suggested position size:** 3–5% of account
-
-**Pressure points:**
-- [strong] Near 20-day support at 41.78 (0.3% away)
-- [moderate] Near high-volume node at 42.69
-
-### 🔴 XLI — Score: 45/100 (LOW)
-
-Regime: Unknown / Mixed | Rotation: Industrials strengthening (RS +3.04% vs SPY) | Pressure: Near high-volume node at 160.43 | RSI: 45.91
-
-**Suggested position size:** 3–5% of account
-
-**Pressure points:**
-- [moderate] Near high-volume node at 160.43
-
-### 🔴 QQQ — Score: 40/100 (LOW)
-
-Regime: Unknown / Mixed | Rotation: Nasdaq 100 (Growth) strengthening (RS +1.62% vs SPY) | Pressure: Near high-volume node at 635.51; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion | RSI: 45.57
-
-**Suggested position size:** 3–5% of account
 
 **Pressure points:**
 - [moderate] Near high-volume node at 635.51
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
+- [moderate] Bollinger squeeze with upward bias — volatility coiling, momentum tilting up
 - [weak] Price and RSI diverging — potential trend exhaustion
+- [strong] Pulled back 5.6% from recent high to the 8-EMA (639.82) in an intact uptrend — better risk/reward than chasing the breakout
+
+### 🔴 XLU — Score: 43/100 (LOW)
+
+Regime: Unknown / Mixed | Rotation: Utilities strengthening (RS +1.59% vs SPY) | Pressure: Near 20-day support at 41.67 (0.7% away); Near high-volume node at 42.97 | RSI: 33.13
+
+**Suggested position size:** 3–5% of account
+
+**Pressure points:**
+- [moderate] Near 20-day support at 41.67 (0.7% away)
+- [moderate] Near high-volume node at 42.97
+
+### 🔴 XLK — Score: 40/100 (LOW)
+
+Regime: Unknown / Mixed | Rotation: Technology neutral (RS +0.84% vs SPY) | Pressure: Near high-volume node at 157.92; Bollinger squeeze with upward bias — volatility coiling, momentum tilting up; Price and RSI diverging — potential trend exhaustion | RSI: 50.84
+
+**Suggested position size:** 3–5% of account
+
+**Pressure points:**
+- [moderate] Near high-volume node at 157.92
+- [moderate] Bollinger squeeze with upward bias — volatility coiling, momentum tilting up
+- [weak] Price and RSI diverging — potential trend exhaustion
+
+### 🔴 XLY — Score: 38/100 (LOW)
+
+Regime: Unknown / Mixed | Rotation: Consumer Discretionary strengthening (RS +1.74% vs SPY) | Pressure: Near 20-day support at 112.03 (1.2% away) | RSI: 35.29
+
+**Suggested position size:** 3–5% of account
+
+**Pressure points:**
+- [moderate] Near 20-day support at 112.03 (1.2% away)
+
+### 🔴 XLP — Score: 38/100 (LOW)
+
+Regime: Unknown / Mixed | Rotation: Consumer Staples neutral (RS +0.87% vs SPY) | Pressure: RSI oversold at 26.0; Near 20-day support at 86.93 (0.9% away); Bollinger squeeze with downward bias — volatility coiling, momentum tilting down | RSI: 26.0
+
+**Suggested position size:** 3–5% of account
+
+**Pressure points:**
+- [moderate] RSI oversold at 26.0
+- [moderate] Near 20-day support at 86.93 (0.9% away)
+- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
+
+### 🔴 IWM — Score: 38/100 (LOW)
+
+Regime: Unknown / Mixed | Rotation: Russell 2000 (Small Cap) strengthening (RS +1.05% vs SPY) | Pressure: Near 20-day support at 255.45 (1.2% away) | RSI: 35.14
+
+**Suggested position size:** 3–5% of account
+
+**Pressure points:**
+- [moderate] Near 20-day support at 255.45 (1.2% away)
 
 ### 🔴 SPY — Score: 33/100 (LOW)
 
-Regime: Unknown / Mixed | Rotation: S&P 500 (Benchmark) neutral (RS +0.0% vs SPY) | Pressure: Near 20-day support at 686.75 (0.3% away) | RSI: 32.51
+Regime: Unknown / Mixed | Rotation: S&P 500 (Benchmark) neutral (RS +0.0% vs SPY) | Pressure: Near 20-day support at 686.75 (1.4% away); Near high-volume node at 715.03 | RSI: 38.81
 
 **Suggested position size:** 3–5% of account
 
 **Pressure points:**
-- [strong] Near 20-day support at 686.75 (0.3% away)
-
-### 🔴 IWM — Score: 33/100 (LOW)
-
-Regime: Unknown / Mixed | Rotation: Russell 2000 (Small Cap) neutral (RS +0.95% vs SPY) | Pressure: Near 20-day support at 256.32 (0.1% away) | RSI: 34.69
-
-**Suggested position size:** 3–5% of account
-
-**Pressure points:**
-- [strong] Near 20-day support at 256.32 (0.1% away)
+- [moderate] Near 20-day support at 686.75 (1.4% away)
+- [moderate] Near high-volume node at 715.03
 
 ## Stock Signals (Leader Sectors)
 
@@ -155,170 +143,142 @@ Regime: Unknown / Mixed | Rotation: Russell 2000 (Small Cap) neutral (RS +0.95% 
 
 ### Real Estate (XLRE)
 
-#### 🟢 EQIX — Equinix — Score: 91/100 (HIGH)
+#### 🟢 O — Realty Income — Score: 93/100 (HIGH)
 
-Parent: Real Estate (RS +5.27% vs SPY, strengthening) | Pressure: Near high-volume node at 1001.87; Bollinger squeeze with upward bias — volatility coiling, momentum tilting up; Pulled back 3.3% from recent high to the 21-EMA (1003.40) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 60.09
-
-**Suggested position size:** 15–20% of account
-
-**Pressure points:**
-- [moderate] Near high-volume node at 1001.87
-- [moderate] Bollinger squeeze with upward bias — volatility coiling, momentum tilting up
-- [strong] Pulled back 3.3% from recent high to the 21-EMA (1003.40) in an intact uptrend — better risk/reward than chasing the breakout
-
-#### 🟢 PSA — Public Storage — Score: 85/100 (HIGH)
-
-Parent: Real Estate (RS +5.27% vs SPY, strengthening) | Pressure: Near 20-day support at 317.05 (0.3% away); Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; 8 consecutive red candles — streak exhaustion risk | RSI: 34.74
+Parent: Real Estate (RS +5.34% vs SPY, strengthening) | Pressure: Near 20-day support at 57.23 (1.3% away); Near high-volume node at 56.26; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Pulled back 4.7% from recent high to the 8-EMA (58.79) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 33.57
 
 **Suggested position size:** 15–20% of account
 
 **Pressure points:**
-- [strong] Near 20-day support at 317.05 (0.3% away)
+- [moderate] Near 20-day support at 57.23 (1.3% away)
+- [moderate] Near high-volume node at 56.26
 - [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
-- [moderate] 8 consecutive red candles — streak exhaustion risk
+- [strong] Pulled back 4.7% from recent high to the 8-EMA (58.79) in an intact uptrend — better risk/reward than chasing the breakout
 
-### Consumer Staples (XLP)
+### Nasdaq 100 (Growth) (QQQ)
 
-#### 🟢 KO — Coca-Cola — Score: 85/100 (HIGH)
+#### 🟢 AMZN — Amazon — Score: 81/100 (HIGH)
 
-Parent: Consumer Staples (RS +1.87% vs SPY, strengthening) | Pressure: RSI oversold at 29.43; Near 20-day support at 92.89 (0.5% away); Near high-volume node at 95.40; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down | RSI: 29.43
-
-**Suggested position size:** 15–20% of account
-
-**Pressure points:**
-- [moderate] RSI oversold at 29.43
-- [strong] Near 20-day support at 92.89 (0.5% away)
-- [moderate] Near high-volume node at 95.40
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
-
-#### 🟢 COST — Costco — Score: 85/100 (HIGH)
-
-Parent: Consumer Staples (RS +1.87% vs SPY, strengthening) | Pressure: RSI oversold at 24.69; Near 20-day support at 1011.64 (0.0% away); Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; 8 consecutive red candles — streak exhaustion risk | RSI: 24.69
+Parent: Nasdaq 100 (Growth) (RS +2.21% vs SPY, strengthening) | Pressure: Near high-volume node at 255.53; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Pulled back 8.7% from recent high to the 8-EMA (253.02) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 56.26
 
 **Suggested position size:** 15–20% of account
 
 **Pressure points:**
-- [moderate] RSI oversold at 24.69
-- [strong] Near 20-day support at 1011.64 (0.0% away)
+- [moderate] Near high-volume node at 255.53
 - [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
-- [moderate] 8 consecutive red candles — streak exhaustion risk
-
-#### 🟢 WMT — Walmart — Score: 84/100 (HIGH)
-
-Parent: Consumer Staples (RS +1.87% vs SPY, strengthening) | Pressure: RSI oversold at 14.75; Near 20-day support at 120.20 (0.1% away); Bollinger squeeze with downward bias — volatility coiling, momentum tilting down | RSI: 14.75
-
-**Suggested position size:** 15–20% of account
-
-**Pressure points:**
-- [strong] RSI oversold at 14.75
-- [strong] Near 20-day support at 120.20 (0.1% away)
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
+- [strong] Pulled back 8.7% from recent high to the 8-EMA (253.02) in an intact uptrend — better risk/reward than chasing the breakout
 
 ### Real Estate (XLRE)
 
-#### 🟢 O — Realty Income — Score: 77/100 (HIGH)
+#### 🟢 PLD — Prologis — Score: 77/100 (HIGH)
 
-Parent: Real Estate (RS +5.27% vs SPY, strengthening) | Pressure: Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Pulled back 3.8% from recent high to the 8-EMA (59.02) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 42.54
-
-**Suggested position size:** 15–20% of account
-
-**Pressure points:**
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
-- [strong] Pulled back 3.8% from recent high to the 8-EMA (59.02) in an intact uptrend — better risk/reward than chasing the breakout
-
-### Consumer Staples (XLP)
-
-#### 🟢 PEP — PepsiCo — Score: 75/100 (HIGH)
-
-Parent: Consumer Staples (RS +1.87% vs SPY, strengthening) | Pressure: Near high-volume node at 134.83; Bollinger squeeze with upward bias — volatility coiling, momentum tilting up; Pulled back 5.5% from recent high to the 8-EMA (137.33) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 36.01
+Parent: Real Estate (RS +5.34% vs SPY, strengthening) | Pressure: Near high-volume node at 126.43; Pulled back 3.1% from recent high to the 8-EMA (126.54) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 44.0
 
 **Suggested position size:** 15–20% of account
 
 **Pressure points:**
-- [moderate] Near high-volume node at 134.83
-- [moderate] Bollinger squeeze with upward bias — volatility coiling, momentum tilting up
-- [strong] Pulled back 5.5% from recent high to the 8-EMA (137.33) in an intact uptrend — better risk/reward than chasing the breakout
+- [moderate] Near high-volume node at 126.43
+- [strong] Pulled back 3.1% from recent high to the 8-EMA (126.54) in an intact uptrend — better risk/reward than chasing the breakout
 
-#### 🟢 NGVC — Natural Grocers by Vitamin Cottage — Score: 75/100 (HIGH)
+#### 🟢 PSA — Public Storage — Score: 77/100 (HIGH)
 
-Parent: Consumer Staples (RS +1.87% vs SPY, strengthening) | Pressure: Near high-volume node at 27.58; Bollinger Band squeeze — compressed volatility, breakout direction unclear; Pulled back 6.6% from recent high to the 8-EMA (27.39) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 42.06
+Parent: Real Estate (RS +5.34% vs SPY, strengthening) | Pressure: Bollinger Band squeeze — compressed volatility, breakout direction unclear; Pulled back 5.4% from recent high to the 8-EMA (327.37) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 33.38
 
 **Suggested position size:** 15–20% of account
 
 **Pressure points:**
-- [moderate] Near high-volume node at 27.58
 - [moderate] Bollinger Band squeeze — compressed volatility, breakout direction unclear
-- [strong] Pulled back 6.6% from recent high to the 8-EMA (27.39) in an intact uptrend — better risk/reward than chasing the breakout
+- [strong] Pulled back 5.4% from recent high to the 8-EMA (327.37) in an intact uptrend — better risk/reward than chasing the breakout
 
-#### 🟢 PG — Procter & Gamble — Score: 73/100 (HIGH)
+#### 🟢 EQIX — Equinix — Score: 76/100 (HIGH)
 
-Parent: Consumer Staples (RS +1.87% vs SPY, strengthening) | Pressure: Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion; Pulled back 3.6% from recent high to the 8-EMA (173.61) in an intact uptrend — better risk/reward than chasing the breakout | RSI: 47.47
+Parent: Real Estate (RS +5.34% vs SPY, strengthening) | Pressure: Near 20-day resistance at 1048.99 (1.4% away); Bollinger squeeze with upward bias — volatility coiling, momentum tilting up; Price and RSI diverging — potential trend exhaustion | RSI: 64.4
 
 **Suggested position size:** 15–20% of account
 
 **Pressure points:**
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
-- [weak] Price and RSI diverging — potential trend exhaustion
-- [strong] Pulled back 3.6% from recent high to the 8-EMA (173.61) in an intact uptrend — better risk/reward than chasing the breakout
-
-### Real Estate (XLRE)
-
-#### 🟡 PLD — Prologis — Score: 68/100 (MEDIUM)
-
-Parent: Real Estate (RS +5.27% vs SPY, strengthening) | Pressure: Near high-volume node at 128.03 | RSI: 49.51
-
-**Suggested position size:** 8–12% of account
-
-**Pressure points:**
-- [moderate] Near high-volume node at 128.03
-
-### Consumer Staples (XLP)
-
-#### 🟡 HELE — Helen of Troy (Household & Personal Products) — Score: 67/100 (MEDIUM)
-
-Parent: Consumer Staples (RS +1.87% vs SPY, strengthening) | Pressure: Near 20-day support at 32.58 (0.4% away); Bollinger squeeze with downward bias — volatility coiling, momentum tilting down | RSI: 30.92
-
-**Suggested position size:** 8–12% of account
-
-**Pressure points:**
-- [strong] Near 20-day support at 32.58 (0.4% away)
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
-
-### Real Estate (XLRE)
-
-#### 🟡 AMT — American Tower — Score: 66/100 (MEDIUM)
-
-Parent: Real Estate (RS +5.27% vs SPY, strengthening) | Pressure: Near 20-day resistance at 192.58 (0.5% away); Bollinger squeeze with upward bias — volatility coiling, momentum tilting up | RSI: 66.82
-
-**Suggested position size:** 8–12% of account
-
-**Pressure points:**
-- [moderate] Near 20-day resistance at 192.58 (0.5% away)
+- [moderate] Near 20-day resistance at 1048.99 (1.4% away)
 - [moderate] Bollinger squeeze with upward bias — volatility coiling, momentum tilting up
+- [weak] Price and RSI diverging — potential trend exhaustion
 
-#### 🟡 OPEN — Opendoor (iBuying) — Score: 62/100 (MEDIUM)
+#### 🟢 OPEN — Opendoor (iBuying) — Score: 72/100 (HIGH)
 
-Parent: Real Estate (RS +5.27% vs SPY, strengthening) | Pressure: Bollinger squeeze with downward bias — volatility coiling, momentum tilting down; Price and RSI diverging — potential trend exhaustion | RSI: 31.81
+Parent: Real Estate (RS +5.34% vs SPY, strengthening) | Pressure: RSI oversold at 22.69; Bollinger squeeze with downward bias — volatility coiling, momentum tilting down | RSI: 22.69
+
+**Suggested position size:** 15–20% of account
+
+**Pressure points:**
+- [moderate] RSI oversold at 22.69
+- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
+
+### Nasdaq 100 (Growth) (QQQ)
+
+#### 🟡 MSFT — Microsoft — Score: 62/100 (MEDIUM)
+
+Parent: Nasdaq 100 (Growth) (RS +2.21% vs SPY, strengthening) | Pressure: RSI oversold at 23.87; Near 20-day support at 418.67 (0.9% away) | RSI: 23.87
 
 **Suggested position size:** 8–12% of account
 
 **Pressure points:**
-- [moderate] Bollinger squeeze with downward bias — volatility coiling, momentum tilting down
+- [moderate] RSI oversold at 23.87
+- [moderate] Near 20-day support at 418.67 (0.9% away)
+
+#### 🟡 AAPL — Apple — Score: 62/100 (MEDIUM)
+
+Parent: Nasdaq 100 (Growth) (RS +2.21% vs SPY, strengthening) | Pressure: RSI oversold at 21.72; Near 20-day support at 323.20 (1.0% away) | RSI: 21.72
+
+**Suggested position size:** 8–12% of account
+
+**Pressure points:**
+- [moderate] RSI oversold at 21.72
+- [moderate] Near 20-day support at 323.20 (1.0% away)
+
+#### 🟡 NVDA — NVIDIA — Score: 62/100 (MEDIUM)
+
+Parent: Nasdaq 100 (Growth) (RS +2.21% vs SPY, strengthening) | Pressure: RSI oversold at 27.84; Bollinger Band squeeze — compressed volatility, breakout direction unclear; Price and RSI diverging — potential trend exhaustion | RSI: 27.84
+
+**Suggested position size:** 8–12% of account
+
+**Pressure points:**
+- [moderate] RSI oversold at 27.84
+- [moderate] Bollinger Band squeeze — compressed volatility, breakout direction unclear
+- [weak] Price and RSI diverging — potential trend exhaustion
+
+### Real Estate (XLRE)
+
+#### 🟡 AMT — American Tower — Score: 58/100 (MEDIUM)
+
+Parent: Real Estate (RS +5.34% vs SPY, strengthening) | Pressure: Near 20-day resistance at 196.84 (0.6% away) | RSI: 69.55
+
+**Suggested position size:** 8–12% of account
+
+**Pressure points:**
+- [moderate] Near 20-day resistance at 196.84 (0.6% away)
+
+### Nasdaq 100 (Growth) (QQQ)
+
+#### 🟡 GOOGL — Alphabet — Score: 58/100 (MEDIUM)
+
+Parent: Nasdaq 100 (Growth) (RS +2.21% vs SPY, strengthening) | Pressure: Bollinger Band squeeze — compressed volatility, breakout direction unclear; Price and RSI diverging — potential trend exhaustion | RSI: 45.11
+
+**Suggested position size:** 8–12% of account
+
+**Pressure points:**
+- [moderate] Bollinger Band squeeze — compressed volatility, breakout direction unclear
 - [weak] Price and RSI diverging — potential trend exhaustion
 
 ## Watchlist Changes
 
-- XLRE: ADD to watchlist — score 70/100
 - XLC: Monitor — score 60/100
-- XLP: Monitor — score 58/100
+- XLRE: Monitor — score 60/100
+- QQQ: Monitor — score 60/100
 
 ## 401k / BrokerageLink Tracker
 
 **Cash available:** $2,600
 > Update cashAvailable in reports/401k-state.json when you move funds from core 401k
 
-🔴 EXIT NOW: FSELX — sector signal turned negative, fee-free
-✅ HOLD: FIDRX, FSLEX
+✅ HOLD: FIDRX, FSLEX, FSELX
 💰 CASH AVAILABLE: 2600 — 1 entry opportunity/ies identified
 📋 POTENTIAL ENTRIES: FRESX (XLRE)
 
@@ -328,19 +288,19 @@ Parent: Real Estate (RS +5.27% vs SPY, strengthening) | Pressure: Bollinger sque
 |---|---|---|---|---|---|
 | FIDRX — Fidelity Select Industrials | XLI | 155 | ✅ Yes | 0 | 0 |
 | FSLEX — Fidelity Environment & Alt Energy | XLU | 155 | ✅ Yes | 0 | 0 |
-| FSELX — Fidelity Select Semiconductors | SMH | 155 | ✅ Yes | 0 | 85 |
+| FSELX — Fidelity Select Semiconductors | SMH | 155 | ✅ Yes | 0 | 0 |
 
 ### Recommendations
 
 ✅ **FIDRX** (HOLD): XLI rotation holding. No fee to exit.
 ✅ **FSLEX** (HOLD): XLU rotation holding. No fee to exit.
-🔴 **FSELX** (EXIT-NOW): SMH has been a laggard for 85 consecutive days. Exit confirmed — no redemption fee.
+✅ **FSELX** (HOLD): SMH rotation holding. No fee to exit.
 
 ### Entry Opportunities
 
 > Confirm 2 consecutive leader days before entering. Check RSI not overbought. Sizing suggestions are % of cash available, capped at 35% per fund.
 
-- **FRESX** — Fidelity Real Estate Fund (XLRE, score 57.8): Real Estate (XLRE) is a rotation leader with RS +5.27% vs SPY, score 57.8. Confirm 2nd consecutive leader day before entering. _Suggested: 12.0% of cash (~$312)._
+- **FRESX** — Fidelity Real Estate Fund (XLRE, score 57.9): Real Estate (XLRE) is a rotation leader with RS +5.34% vs SPY, score 57.9. Confirm 2nd consecutive leader day before entering. _Suggested: 12.0% of cash (~$312)._
 
 ---
 *Signal summarizer only. Not financial advice. Final decisions are yours.*
